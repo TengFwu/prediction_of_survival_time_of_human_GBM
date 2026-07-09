@@ -5,7 +5,7 @@ This project aims to predict the death risk of patients diagnosed with glioblast
 
 Academic Context: This project was created for the Machine Learning Portfolio discipline at UNESP (São Paulo State University), specifically for the Supervised Learning Applied to Biological and Health Data module.
 
-Group 4: Iris, Joyce, Teng Fwu Shing
+Group 4:  Iris Moreira da Silva,  Joyce Alessandra Lima, Teng Fwu Shing
 
 Professor: Ricardo Puziol de Oliveira
 
