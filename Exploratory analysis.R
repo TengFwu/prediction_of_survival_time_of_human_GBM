@@ -11,9 +11,9 @@
 
 # Authors:
 
-# Iris
+#  Iris Moreira da Silva
 
-# Joyce
+#  Joyce Alessandra Lima
 
 # Teng Fwu Shing
 
